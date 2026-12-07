@@ -1,0 +1,73 @@
+EXPERIMENT-1 
+
+AIM-To explain client-server architecture and observe http requests and responses using browser developer tools. 
+
+#Understanding Client-Server Architecture 
+
+Client-server architecture is a distributed application structure that partitions tasks or workloads between the providers of a resource or service (servers) and the service requesters (clients). 
+
+    The Client: This is the user-facing end of the application—typically a web browser (like Chrome, Firefox, or Safari), a mobile app, or any device/software that initiates communication. The client's job is to send requests and render the response into an interactive user interface (HTML, CSS, JavaScript). 
+
+    The Server: This is a powerful remote computer or cluster running server software (such as Node.js, Nginx, Apache, or Python/Django). The server listens for incoming requests from clients, processes business logic, interacts with databases or external APIs, and sends back the appropriate data or files. 
+
+    The Request-Response Cycle: Communication happens over the HTTP/HTTPS protocol: 
+
+    Request: The client sends an HTTP request containing a method (GET, POST, etc.), headers, and sometimes a body or parameters. 
+
+    Processing: The server receives the request, authenticates or processes it, and fetches the required data. 
+
+    Response: The server sends back an HTTP response containing a status code (e.g., 200 OK, 404 Not Found), response headers, and the response body (JSON, HTML, images, etc.). 
+
+Observing HTTP Requests & Responses in                                   Browser Developer Tools 
+
+Every modern web browser comes equipped with built-in Developer Tools that allow you to inspect the exact network traffic passing between your browser and the server. Here is how to use the Network Tab: 
+
+Step 1: Open Developer Tools 
+
+~Windows/Linux: Press F12# or Ctrl + Shift + I. 
+
+~macOS: Press CMDB + Option + I. 
+
+~Alternatively, right-click anywhere on a webpage and select Inspect. 
+
+Step 2: Navigate to the Network Tab 
+
+Find and click on the Network tab in the developer tools panel. Ensure that the recording button (a red circle in the top-left corner of the panel) is active. 
+
+Step 3: Capture Network Traffic 
+
+    Check the Preserve log box if you want to keep logs across page reloads. 
+
+    Refresh the page (F5 or CMDB + R) or perform an action on the page (like clicking on a button or submitting a form). 
+
+    You will see a waterfall of requests populate the table in real time. Each row represents a single HTTP request. 
+
+Step 4: Inspect Requests and Responses 
+
+Click on any individual request in the table to open its detail pane, which is typically divided into several tabs: 
+
+*Headers: Shows the Request URL, Request Method (GET/POST), Status Code, Response Headers, and Request Headers (user agent, cookies, authorization tokens). 
+
+*Payload / Request Data: Displays the data sent to the server (e.g., form submissions or JSON payloads in POST requests). 
+
+*Response / Preview: Shows the data sent back by the server. You can view raw text, formatted JSON data, or rendered HTML. 
+
+*Timing: Breaks down how long the request took (DNS lookup, TCP handshake, waiting for server response TTFB, and downloading content). 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 

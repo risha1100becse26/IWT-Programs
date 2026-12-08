@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            color: black;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Class selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 30px;
+            border: 2px solid navy;
+        }
+
+        /* ID selector */
+        #name {
+            color: green;
+            font-size: 25px;
+        }
+
+        /* Attribute selector */
+        input[type="text"] {
+            background-color: lightyellow;
+            padding: 8px;
+        }
+
+        /* Combined selector */
+        .profile p {
+            font-size: 17px;
+        }
+
+        /* Specificity example */
+        p {
+            color: blue;
+        }
+
+        .special {
+            color: red;
+        }
+
+        #unique {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="name">Rahul Sharma</h2>
+
+        <p>Course: B.Tech Computer Science</p>
+        <p>University: Chitkara University</p>
+        <p>Semester: First Year</p>
+        <p>Roll Number: 101</p>
+
+        <p class="special">
+            I am interested in programming and web development.
+        </p>
+
+        <p id="unique">
+            My goal is to become a software developer.
+        </p>
+
+        <h3>Student Information</h3>
+
+        <input type="text" value="Rahul Sharma">
+
+        <br><br>
+
+        <input type="text" value="Computer Science">
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        /* Hover pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Focus pseudo-class */
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+        }
+
+        /* First child pseudo-class */
+        li:first-child {
+            color: red;
+        }
+
+        /* Last child pseudo-class */
+        li:last-child {
+            color: green;
+        }
+
+        /* Before pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After pseudo-element */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* First letter pseudo-element */
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        /* Selection pseudo-element */
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Webpage</h1>
+
+    <div class="container">
+
+        <h2>About Us</h2>
+
+        <p>
+            We provide quality education and learning
+            opportunities for students.
+        </p>
+
+        <h2>Our Courses</h2>
+
+        <ul>
+            <li>Computer Science</li>
+            <li>Information Technology</li>
+            <li>Mechanical Engineering</li>
+            <li>Electronics Engineering</li>
+        </ul>
+
+        <h2>Contact Us</h2>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>

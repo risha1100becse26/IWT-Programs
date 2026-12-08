@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Form</title>
+</head>
+<body>
+
+<table width="100%" cellpadding="12">
+<tr>
+<td>
+
+<h1 align="center">Student Information Form</h1>
+<p align="center">Please fill in the following details carefully.</p>
+<hr>
+
+<form>
+<table width="100%" cellpadding="8">
+<tr>
+<td width="50%" valign="top">
+
+<h3>Personal Information</h3>
+
+<label>Full Name:</label><br>
+<input type="text" name="name" size="35"><br><br>
+
+<label>Father's Name:</label><br>
+<input type="text" name="father" size="35"><br><br>
+
+<label>Mother's Name:</label><br>
+<input type="text" name="mother" size="35"><br><br>
+
+<label>Email Address:</label><br>
+<input type="email" name="email" size="35"><br><br>
+
+<label>Password:</label><br>
+<input type="password" name="password" size="35"><br><br>
+
+<label>Mobile Number:</label><br>
+<input type="tel" name="mobile" size="35"><br><br>
+
+<label>Date of Birth:</label><br>
+<input type="date" name="dob"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+<br><br>
+
+<label>Address:</label><br>
+<textarea name="address" rows="4" cols="35"></textarea><br><br>
+
+<label>City:</label><br>
+<input type="text" name="city" size="35"><br><br>
+
+<label>State:</label><br>
+<select name="state">
+    <option>Punjab</option>
+    <option>Haryana</option>
+    <option>Himachal Pradesh</option>
+    <option>Delhi</option>
+    <option>Other</option>
+</select><br><br>
+
+<h3>Course Information</h3>
+
+<label>Course:</label><br>
+<select name="course">
+    <option>B.Tech CSE</option>
+    <option>B.Tech IT</option>
+    <option>BCA</option>
+    <option>MCA</option>
+    <option>BBA</option>
+    <option>B.Com</option>
+</select><br><br>
+
+<label>Semester:</label><br>
+<select name="semester">
+    <option>Semester 1</option>
+    <option>Semester 2</option>
+    <option>Semester 3</option>
+    <option>Semester 4</option>
+    <option>Semester 5</option>
+    <option>Semester 6</option>
+</select><br><br>
+
+<label>Roll Number:</label><br>
+<input type="text" name="roll" size="35"><br><br>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>Academic Performance</h3>
+
+<label>Class 10 Percentage:</label><br>
+<input type="number" name="class10" min="0" max="100"><br><br>
+
+<label>Class 12 Percentage:</label><br>
+<input type="number" name="class12" min="0" max="100"><br><br>
+
+<label>Previous Semester Marks:</label><br>
+<input type="number" name="marks" min="0" max="100"><br><br>
+
+<label>Favourite Subject:</label><br>
+<select name="subject">
+    <option>Programming in C</option>
+    <option>Mathematics</option>
+    <option>Web Technology</option>
+    <option>Physics</option>
+    <option>English</option>
+</select><br><br>
+
+<h3>Skills and Interests</h3>
+
+<label>Select Your Skills:</label><br>
+<input type="checkbox" name="skill" value="coding"> Coding<br>
+<input type="checkbox" name="skill" value="communication"> Communication<br>
+<input type="checkbox" name="skill" value="leadership"> Leadership<br>
+<input type="checkbox" name="skill" value="teamwork"> Teamwork<br>
+<input type="checkbox" name="skill" value="design"> Designing<br><br>
+
+<label>Hobbies:</label><br>
+<input type="checkbox" name="hobby" value="reading"> Reading<br>
+<input type="checkbox" name="hobby" value="sports"> Sports<br>
+<input type="checkbox" name="hobby" value="music"> Music<br>
+<input type="checkbox" name="hobby" value="travel"> Travelling<br>
+<input type="checkbox" name="hobby" value="gaming"> Gaming<br><br>
+
+<label>Preferred Activity:</label><br>
+<select name="activity">
+    <option>Sports</option>
+    <option>Cultural Events</option>
+    <option>Technical Events</option>
+    <option>Social Service</option>
+</select><br><br>
+
+<h3>Additional Information</h3>
+
+<label>Upload Photograph:</label><br>
+<input type="file" name="photo"><br><br>
+
+<label>Why did you choose this course?</label><br>
+<textarea name="reason" rows="4" cols="35"></textarea><br><br>
+
+<input type="checkbox" name="confirm">
+I confirm that the information is correct.
+
+</td>
+</tr>
+</table>
+
+<hr>
+
+<p align="center">
+<input type="submit" value="Submit Form">
+<input type="reset" value="Reset Form">
+</p>
+
+</form>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>

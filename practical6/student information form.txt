@@ -1,0 +1,1 @@
+AIM- To create a student information form using HTML form elements such as text fields, password fields, radio buttons, checkboxes, drop-down lists, and buttons.

@@ -1,0 +1,1 @@
+AIM-A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on diffcrent browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.

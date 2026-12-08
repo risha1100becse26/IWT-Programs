@@ -1,0 +1,1 @@
+Aim: To create a webpage using hyperlinks and navigation links to connect different sections and other webpages.

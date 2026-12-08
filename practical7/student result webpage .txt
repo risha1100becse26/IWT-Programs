@@ -1,0 +1,1 @@
+Aim: To create a student result webpage using HTML tables to display student details, subjects, marks, and total percentage. 

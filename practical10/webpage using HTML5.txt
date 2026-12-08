@@ -1,0 +1,1 @@
+Aim: To create a webpage using HTML5 semantic elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer> to organize webpage content properly

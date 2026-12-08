@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #fff3e0;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: brown;
+            color: white;
+            padding: 20px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 25px;
+        }
+
+        .food {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-sizing: border-box;
+            flex: 1 1 200px;
+            max-width: 280px;
+        }
+
+        .food img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .food h2 {
+            color: brown;
+        }
+
+        .food p {
+            color: #555;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+
+        @media(max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="food">
+            <img src="https://placehold.co/250x150?text=Pizza">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza with fresh toppings.</p>
+            <h3>₹250</h3>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/250x150?text=Burger">
+            <h2>Burger</h2>
+            <p>Fresh burger with cheese and vegetables.</p>
+            <h3>₹120</h3>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/250x150?text=Pasta">
+            <h2>Pasta</h2>
+            <p>Creamy pasta with delicious white sauce.</p>
+            <h3>₹180</h3>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/250x150?text=Sandwich">
+            <h2>Sandwich</h2>
+            <p>Healthy sandwich with fresh vegetables.</p>
+            <h3>₹100</h3>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

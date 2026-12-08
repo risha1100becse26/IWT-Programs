@@ -1,0 +1,1 @@
+Aim: To create an HTML webpage using different form elements such as text fields, radio buttons, checkboxes, drop-down lists, text areas, and buttons to collect user information.
